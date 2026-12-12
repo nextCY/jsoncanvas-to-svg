@@ -1,0 +1,53 @@
+{
+  "name": "jsoncanvas-to-svg",
+  "version": "0.1.0",
+  "description": "Zero-dependency JSON Canvas 1.0 (.canvas) to standalone vector SVG renderer and CLI for Node.js and browsers.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "jsoncanvas-to-svg": "./bin/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "json-canvas",
+    "jsoncanvas",
+    "obsidian",
+    "obsidian-canvas",
+    "svg",
+    "diagram",
+    "renderer",
+    "cli"
+  ],
+  "author": "NextChai",
+  "license": "MIT",
+  "homepage": "https://moremoretools.com/json-canvas-to-svg/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nextCY/jsoncanvas-to-svg.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nextCY/jsoncanvas-to-svg/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

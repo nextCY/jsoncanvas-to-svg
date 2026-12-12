@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "grp-1",
+      "type": "group",
+      "x": -20,
+      "y": -36,
+      "width": 620,
+      "height": 220,
+      "label": "JSON Canvas 1.0 → SVG",
+      "color": "5"
+    },
+    {
+      "id": "n-1",
+      "type": "text",
+      "x": 0,
+      "y": 10,
+      "width": 250,
+      "height": 145,
+      "color": "4",
+      "text": "# Input (.canvas)\nPlain JSON list of:\n- **nodes** (text, group, file, link)\n- **edges** (sides, arrows, labels)"
+    },
+    {
+      "id": "n-2",
+      "type": "text",
+      "x": 330,
+      "y": 10,
+      "width": 250,
+      "height": 145,
+      "color": "6",
+      "text": "# Output (.svg)\nStandalone vector `<svg>`\n- Zero dependencies\n- Works in Node, Workers & browsers"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-1",
+      "fromNode": "n-1",
+      "fromSide": "right",
+      "toNode": "n-2",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "canvasToSvg()"
+    }
+  ]
+}
