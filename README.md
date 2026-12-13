@@ -15,13 +15,13 @@ Zero-dependency **JSON Canvas 1.0 (`.canvas`) → standalone vector SVG** render
 
 ## Quick Start (CLI)
 
-Run directly from GitHub with `npx` (no build step required):
+Run directly with `npx`:
 
 ```bash
-npx github:nextCY/jsoncanvas-to-svg examples/sample.canvas -o board.svg
+npx jsoncanvas-to-svg examples/sample.canvas -o board.svg
 
 # Or read from stdin and write SVG to stdout:
-cat board.canvas | npx github:nextCY/jsoncanvas-to-svg - > board.svg
+cat board.canvas | npx jsoncanvas-to-svg - > board.svg
 ```
 
 ---
@@ -29,7 +29,7 @@ cat board.canvas | npx github:nextCY/jsoncanvas-to-svg - > board.svg
 ## Programmatic API (TypeScript / ESM)
 
 ```bash
-npm install github:nextCY/jsoncanvas-to-svg
+npm install jsoncanvas-to-svg
 ```
 
 ```ts
