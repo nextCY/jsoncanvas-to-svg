@@ -12,7 +12,7 @@
     }
   },
   "bin": {
-    "jsoncanvas-to-svg": "./bin/cli.mjs"
+    "jsoncanvas-to-svg": "bin/cli.mjs"
   },
   "files": [
     "dist",
